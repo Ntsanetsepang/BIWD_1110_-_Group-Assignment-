@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse | Streama k'hona</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <i class="fas fa-film"></i>
+            <h1>Streama K'hona</h1>
+            <button class="nav-toggle btn btn-outline-secondary d-md-none" type="button" id="navToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul id="navList">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="browse.html">Browse</a></li>
+                <li><a href="watchlist.html">watchlist</a></li>
+                <li><a href="review.html">review</a></li>
+                <li><a href="about.html">about</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Browse Catalogue</h1>
+            <p>Explore films and documentaries across Action, Comedy, Documentary, Drama, and Romance.</p>
+
+            <!-- Search filter-->
+            <div class="row g-3 align-items-center mb-4">
+                <div class="col-md-5">
+                    <input type="search" id="browseSearch" class="form-control" placeholder="Search by title or description...">
+                </div>
+                <div class="col-md-4">
+                    <select id="genreFilter" class="form-select" aria-label="Filter by genre">
+                        <option value="all">All Genres</option>
+                        <option value="Action">Action</option>
+                        <option value="Comedy">Comedy</option>
+                        <option value="Documentary">Documentary</option>
+                        <option value="Drama">Drama</option>
+                        <option value="Romance">Romance</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <select id="sortSelect" class="form-select" aria-label="Sort titles">
+                        <option value="default">Sort: Featured</option>
+                        <option value="title-asc">Name (A-Z)</option>
+                        <option value="year-desc">Year (Newest)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="fetchStatus" class="mb-3"></div>
+            <div id="browseAlert" class="mb-3"></div>
+            <div class="row g-4" id="catalogueGrid"></div>
+        </section>
+    </main>
+
+    <!-- Title -->
+    <div class="modal fade" id="titleModal" tabindex="-1" aria-labelledby="titleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="titleModalLabel">Title Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                
+                <div class="modal-body">
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <img id="modalPoster" src="images/spiderman-one-last-swing.jpg" class="img-fluid rounded" alt="Poster">
+                        </div>
+                        <div class="col-md-8">
+                            <span id="modalGenre" class="badge bg-primary mb-2"></span>
+                            <p class="text-muted small mb-2" id="modalMeta"></p>
+                            <p id="modalDesc"></p>
+                            <video id="modalTrailer" class="w-100 rounded" controls preload="metadata">
+                                <source src="" type="video/mp4">
+                            </video>
+                            <iframe id="modalTrailerFrame" class="w-100 rounded d-none" height="315" title="YouTube trailer" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-primary" id="modalWatchlistBtn">Add to My List</button>
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/lesotho-tour-as" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://x.com/lesotho-tour-as" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.instagram.com/lesotho-tour-as" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+        <p>&copy; 2027 copyright  | Streama k'hona</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

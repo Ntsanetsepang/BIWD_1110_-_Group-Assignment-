@@ -1,0 +1,35 @@
+
+
+atleast 3 catagories
+
+
+bootstrap cards
+action 
+     spiderman go back home
+     avangers domsday
+     somehting
+
+
+documentary
+
+        jasen ha chines  spy
+        blue eyed girl 
+        cat matlala the ruturn 
+        victims of sgk
+
+
+romance 
+
+
+search in catagory under hearder sort and fileter name genere
+
+note:Use JavaScript to display catalogue cards dynamically from the data rather than manually writing every card in HTML. docuument.write (" article" )
+
+
+6 imagaes thumbnails 
+
+
+
+about section notes
+
+use boot 

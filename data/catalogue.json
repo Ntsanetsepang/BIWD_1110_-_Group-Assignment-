@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "spiderman one last swing",
+    "genre": "Action",
+    "year": 2025,
+    "duration": "2h 18m",
+    "description": "Our hero races across rooftops and portals to find his way back home.",
+    "image": "images/spiderman-one-last-swing.jpg",
+    "trailer": "https://www.youtube.com/embed/Tt5F0DQoWJA"
+  },
+  {
+    "id": 2,
+    "title": "avangers domsday",
+    "genre": "Action",
+    "year": 2026,
+    "duration": "2h 35m",
+    "description": "Earth's mightiest defenders unite for one final stand against doomsday.",
+    "image": "images/avangers-doomsday.jpeg",
+    "trailer": "https://www.youtube.com/embed/irVNGjRFZGk"
+  },
+  {
+    "id": 3,
+    "title": "Primetime",
+    "genre": "Action",
+    "year": 2026,
+    "duration": "1h 52m",
+    "description": "A crime thriller following a television host drawn into a dangerous undercover sting.",
+    "image": "images/Primetime.png",
+    "trailer": "https://www.youtube.com/embed/nuFQF7VFt5E"
+  },
+  {
+    "id": 4,
+    "title": "Tsotsi",
+    "genre": "Drama",
+    "year": 2005,
+    "duration": "1h 34m",
+    "description": "A young Johannesburg gang leader's life changes after he steals a car and discovers a baby in the back seat.",
+    "image": "images/Tsotsi.png",
+    "trailer": "https://www.youtube.com/embed/ATs7PCkeFWo"
+  },
+  {
+    "id": 5,
+    "title": "jansen huang the chinese spy",
+    "genre": "Documentary",
+    "year": 2024,
+    "duration": "1h 30m",
+    "description": "An investigative look into covert intelligence and undercover networks.",
+    "image": "images/Jamsen Huang the chinese spy.png",
+    "trailer": "https://www.youtube.com/embed/0LcOTn9XhuE"
+  },
+  {
+    "id": 6,
+    "title": "Theranos",
+    "genre": "Documentary",
+    "year": 2019,
+    "duration": "1h 59m",
+    "description": "The rise and collapse of Elizabeth Holmes and Theranos, the blood-testing startup that promised to revolutionize healthcare.",
+    "image": "images/elizabeth holmes_ Theranos.jpeg",
+    "trailer": "https://www.youtube.com/embed/kyjQgIexxIo"
+  },
+  {
+    "id": 7,
+    "title": "Cat Matlala: 9 Lives",
+    "genre": "Documentary",
+    "year": 2025,
+    "duration": "1h 40m",
+    "description": "Following the remarkable comeback story that captured everyone's attention.",
+    "image": "images/cat-matlala-9-lives.jpeg",
+    "trailer": "https://www.youtube.com/embed/L6w34kiQa2g?start=1011"
+  },
+  {
+    "id": 8,
+    "title": "Godzilla Minus One",
+    "genre": "Action",
+    "year": 2023,
+    "duration": "2h 4m",
+    "description": "In postwar Japan, a traumatized former pilot joins civilians to confront a massive, regenerating kaiju.",
+    "image": "images/godzilla minus one.png",
+    "trailer": "https://www.youtube.com/embed/rCXx8hx0PLs"
+  },
+  {
+    "id": 9,
+    "title": "Sarafina",
+    "genre": "Drama",
+    "year": 1992,
+    "duration": "1h 57m",
+    "description": "A young South African student finds courage through music and her teacher's guidance during the 1976 Soweto Uprising.",
+    "image": "images/sarafina.png",
+    "trailer": "https://www.youtube.com/embed/sILIdOSGeDM"
+  },
+  {
+    "id": 10,
+    "title": "Diary of a Wimpy Kid",
+    "genre": "Comedy",
+    "year": 2010,
+    "duration": "1h 34m",
+    "description": "Middle-schooler Greg Heffley tries to survive awkward friendships, bullies, and his family while chasing popularity.",
+    "image": "images/diary of a wimpy kid.png",
+    "trailer": "https://www.youtube.com/embed/GgyIWm5zxbI"
+  },
+  {
+    "id": 11,
+    "title": "12 Dates of Christmas",
+    "genre": "Romance",
+    "year": 2011,
+    "duration": "1h 30m",
+    "description": "Reliving Christmas Eve on a loop gives Kate a chance to mend her relationships and find unexpected love.",
+    "image": "images/12 dates of Christmas.png",
+    "trailer": "https://www.youtube.com/embed/AGFqDK6CT0U"
+  },
+  {
+    "id": 12,
+    "title": "Blood Diamond",
+    "genre": "Drama",
+    "year": 2006,
+    "duration": "2h 23m",
+    "description": "During Sierra Leone's civil war, a fisherman and a smuggler search for a rare diamond that could reunite a family.",
+    "image": "images/blood diamond.png",
+    "trailer": "https://www.youtube.com/embed/y2sZ0pwJkxc"
+  }
+]
